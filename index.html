@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lumier BeauLab</title>
+
+    <!-- Font & Icon Pack -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+    <link rel="stylesheet" href="welcomestyle.css">
+</head>
+<body>
+
+    <!-- BACKGROUND LAYERS -->
+    <div id="stars"></div>
+    <div id="liquidCurtain" class="liquid-ripple"></div>
+
+    <!-- TOMBOL TOGGLE DARK MODE -->
+    <button id="themeToggle" class="theme-toggle-btn" aria-label="Ubah Tema">
+        <i class="fas fa-moon"></i>
+    </button>
+
+    <!-- WELCOME SCREEN SECTION -->
+    <section id="welcome">
+        <div class="container">
+            <img src="logo.png" alt="Logo Lumier" class="logo">
+            <h1>Selamat Datang</h1>
+            <p>Terima kasih telah mengunjungi website kami.</p>
+            <button id="enterBtn" class="glass-btn">Masuk</button>
+        </div>
+    </section>
+
+    <!-- MAIN PAGE CONTENT -->
+    <main id="main-page">
+
+        <!-- HERO SECTION -->
+        <section class="hero-section">
+            <div class="container">
+                <img src="logo.png" alt="Logo Lumier" class="logo">
+                <h1>Lumier BeauLab</h1>
+                <p>Solusi terpercaya untuk perawatan kuku dan seni kuku yang menakjubkan.</p>
+                
+                <div class="button-group">
+                    <button class="glass-btn" onclick="document.getElementById('about-section').scrollIntoView({behavior:'smooth'})">Tentang Kami</button>
+                    <button class="glass-btn" onclick="document.getElementById('portfolio-section').scrollIntoView({behavior:'smooth'})">Portofolio Kami</button>
+                    <button class="glass-btn" onclick="document.getElementById('service-section').scrollIntoView({behavior:'smooth'})">Layanan & Harga</button>
+                    <button class="glass-btn" onclick="document.getElementById('location-section').scrollIntoView({behavior:'smooth'})">Lokasi Kami</button>
+                    <button class="glass-btn" onclick="document.getElementById('contact-section').scrollIntoView({behavior:'smooth'})">Jam Operasional & Kontak</button>
+                </div>
+            </div>
+        </section>
+
+        <!-- ABOUT SECTION -->
+        <section id="about-section" class="reveal">
+            <div class="container">
+                <div class="glass-card liquid-glass">
+                    <h2>Tentang Kami</h2>
+                    <p>
+                        LUMIER.BEAULAB adalah salon kecantikan yang berfokus pada
+                        layanan nail care dan beauty treatment profesional.
+                        Kami menghadirkan pelayanan berkualitas dengan standar
+                        kebersihan, kenyamanan, dan kepuasan pelanggan yang tinggi.
+                        Kami percaya bahwa kecantikan bukan hanya tentang penampilan,
+                        tetapi juga tentang rasa percaya diri dan kenyamanan yang
+                        Anda rasakan setelah mendapatkan perawatan terbaik.
+                    </p>
+                    <p class="about-quote">"It's the light you bring home with you."</p>
+                </div>
+            </div>
+        </section>
+
+       <!-- PORTFOLIO SECTION -->
+        <section id="portfolio-section" class="reveal">
+            <div class="container">
+                <div class="portfolio-main-box glass-card">
+                    <h2>Portofolio Kami</h2>
+                    <p class="portfolio-subtitle">Setiap kategori akan bergulir otomatis. Klik foto untuk memperbesar (*zoom*).</p>
+                    
+                    <div class="portfolio-slider-wrapper">
+                        <!-- SLIDER INDUK (MAIN SLIDER) -->
+                        <div class="swiper portfolio-main-swiper">
+                            <div class="swiper-wrapper">
+                                
+                                <!-- KATEGORI 1: WEDDING NAIL ART -->
+                                <div class="swiper-slide portfolio-card">
+                                    <div class="swiper portfolio-nested-swiper">
+                                        <div class="swiper-wrapper">
+                                            <div class="swiper-slide"><img src="Wedding Nail.png" alt="Wedding 1"></div>
+                                            <div class="swiper-slide"><img src="Wedding Nail 2.png" alt="Wedding 2"></div>
+                                            <div class="swiper-slide"><img src="Wedding Nail 3.png" alt="Wedding 3"></div>
+                                        </div>
+                                    </div>
+                                    <h3>Wedding Nail Art</h3>
+                                </div>
+
+                                <!-- KATEGORI 2: MARBLE NAIL ART -->
+                                <div class="swiper-slide portfolio-card">
+                                    <div class="swiper portfolio-nested-swiper">
+                                        <div class="swiper-wrapper">
+                                            <div class="swiper-slide"><img src="Marble Nail.png" alt="Marble 1"></div>
+                                            <div class="swiper-slide"><img src="Marble Nail 2.png" alt="Marble 2"></div>
+                                            <div class="swiper-slide"><img src="Marble Nail 3.png" alt="Marble 3"></div>
+                                        </div>
+                                    </div>
+                                    <h3>Marble Nail Art</h3>
+                                </div>
+
+                                <!-- KATEGORI 3: CHROME NAIL ART -->
+                                <div class="swiper-slide portfolio-card">
+                                    <div class="swiper portfolio-nested-swiper">
+                                        <div class="swiper-wrapper">
+                                            <div class="swiper-slide"><img src="Chrome Nail.png" alt="Chrome 1"></div>
+                                            <div class="swiper-slide"><img src="Chrome Nail 2.png" alt="Chrome 2"></div>
+                                            <div class="swiper-slide"><img src="Chrome Nail 3.png" alt="Chrome 3"></div>
+                                        </div>
+                                    </div>
+                                    <h3>Chrome Nail Art</h3>
+                                </div>
+
+                                <!-- KATEGORI 4: CAT EYE NAIL ART -->
+                                <div class="swiper-slide portfolio-card">
+                                    <div class="swiper portfolio-nested-swiper">
+                                        <div class="swiper-wrapper">
+                                            <div class="swiper-slide"><img src="Cat Eye Nail.png" alt="Cat Eye 1"></div>
+                                            <div class="swiper-slide"><img src="Cat Eye Nail 2.png" alt="Cat Eye 2"></div>
+                                            <div class="swiper-slide"><img src="Cat Eye Nail 3.png" alt="Cat Eye 3"></div>
+                                        </div>
+                                    </div>
+                                    <h3>Cat Eye Nail Art</h3>
+                                </div>
+
+                                <!-- KATEGORI 5: 3D NAIL ART -->
+                                <div class="swiper-slide portfolio-card">
+                                    <div class="swiper portfolio-nested-swiper">
+                                        <div class="swiper-wrapper">
+                                            <div class="swiper-slide"><img src="3D Nail.png" alt="3D Nail 1"></div>
+                                            <div class="swiper-slide"><img src="3D Nail 2.png" alt="3D Nail 2"></div>
+                                            <div class="swiper-slide"><img src="3D Nail 3.png" alt="3D Nail 3"></div>
+                                        </div>
+                                    </div>
+                                    <h3>3D Nail Art</h3>
+                                </div>
+
+                                <!-- KATEGORI BARU: CAT FRENCH -->
+                                <div class="swiper-slide portfolio-card">
+                                    <div class="swiper portfolio-nested-swiper">
+                                        <div class="swiper-wrapper">
+                                            <div class="swiper-slide"><img src="Cat French.png" alt="Cat French 1"></div>
+                                            <div class="swiper-slide"><img src="Cat French 2.png" alt="Cat French 2"></div>
+                                            <div class="swiper-slide"><img src="Cat French 3.png" alt="Cat French 3"></div>
+                                        </div>
+                                    </div>
+                                    <h3>Cat French</h3>
+                                </div>
+
+                            </div>
+                        </div>
+
+                        <!-- Navigasi Panah untuk Slider Induk -->
+                        <button class="portfolio-nav-btn prev-btn">
+                            <i class="fas fa-chevron-left"></i>
+                        </button>
+                        <button class="portfolio-nav-btn next-btn">
+                            <i class="fas fa-chevron-right"></i>
+                        </button>
+                    </div>
+                </div> 
+            </div>
+        </section>
+
+        <!-- SERVICES SECTION -->
+        <section id="service-section" class="reveal">
+            <div class="container">
+                <h2>Layanan & Harga</h2>
+                <div class="service-wrapper">
+                    <div class="service-card liquid-glass">
+                        <h3>Nail Treatment</h3>
+                        <div class="service-item"><span>Lumier Reset</span><span>50K</span></div>
+                        <small>Russian Manicure + FREE Vitamin</small>
+                        <div class="service-item"><span>Lumier Overlay</span><span>100K</span></div>
+                        <small>Russian Manicure + Overlay</small>
+                        <div class="service-item"><span>Add On Basic Gel Polish</span><span>30K</span></div>
+                        <div class="service-item"><span>Add On Fake Nails Extension</span><span>8K / Nail</span></div>
+                        <div class="service-item"><span>Lumier Simple</span><span>95K</span></div>
+                        <small>Pedicure + Simple Gel Polish + Vitamin</small>
+                        <div class="service-item"><span>Lumier Callus Treatment</span><span>175K</span></div>
+                        <small>Callus Treatment + Pedicure + Vitamin</small>
+                        <div class="service-item"><span>Lumier Callus Extra</span><span>210K</span></div>
+                        <small>Callus Treatment + Pedicure + Simple Gel Polish</small>
+                    </div>
+
+                    <div class="service-card liquid-glass">
+                        <h3>Nail Art by April</h3>
+                        <div class="service-item"><span>Easy Nail Art</span><span>5–10K / Nail</span></div>
+                        <div class="service-item"><span>Medium Nail Art</span><span>15–20K / Nail</span></div>
+                        <div class="service-item"><span>Hard Nail Art</span><span>25–30K / Nail</span></div>
+                        <div class="service-item"><span>Advance Nail Art</span><span>> 30K / Nail</span></div>
+                        <hr>
+                        <h3>Nail Art by Team</h3>
+                        <div class="service-item"><span>Easy Nail Art</span><span>4–8K / Nail</span></div>
+                        <div class="service-item"><span>Medium Nail Art</span><span>9–15K / Nail</span></div>
+                        <div class="service-item"><span>Hard Nail Art</span><span>16–25K / Nail</span></div>
+                        <hr>
+                        <h3>Removal</h3>
+                        <div class="service-item"><span>Remove Gel Polish</span><span>30K</span></div>
+                        <div class="service-item"><span>Remove Nail Art / Overlay</span><span>50K</span></div>
+                        <div class="service-item"><span>Remove Nail Extension</span><span>100K</span></div>
+                    </div>
+                </div>
+
+                <div class="home-service liquid-glass">
+                    <h3>Home Service</h3>
+                    <p>Tersedia dengan minimum transaksi <strong>Rp 250.000</strong></p>
+                </div>
+                <p class="price-note">*Seluruh harga dalam ribuan rupiah</p>
+            </div>
+        </section>
+
+        <!-- LOCATION SECTION -->
+        <section id="location-section" class="reveal">
+            <div class="container">
+                <h2>Lokasi Kami</h2>
+                <p>Temukan lokasi kantor kami melalui Google Maps.</p>
+                <div class="map-glass">
+                    <iframe src="https://maps.google.com/maps?q=Metland%20Cibitung&t=&z=15&ie=UTF8&iwloc=&output=embed" loading="lazy" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe>
+                </div>
+                <button class="glass-btn" onclick="window.open('https://maps.google.com')">Buka di Google Maps</button>
+            </div>
+        </section>
+
+        <!-- CONTACT SECTION -->
+        <section id="contact-section" class="reveal">
+            <div class="container">
+                <div class="contact-card liquid-glass">
+                    <div class="contact-grid">
+                        <div class="contact-column">
+                            <h2>Jam Operasional & Kontak</h2>
+                            <div class="schedule">
+                                <h3>Senin, Rabu, Kamis</h3>
+                                <p>12.00 - 20.00</p>
+                            </div>
+                            <div class="schedule">
+                                <h3>Selasa, Jumat, Sabtu, Minggu</h3>
+                                <p>10.00 - 18.00</p>
+                            </div>
+                            <div class="note">
+                                <p>Anda dapat memesan perawatan di luar jam kerja dengan konfirmasi sebelumnya.</p>
+                            </div>
+                        </div>
+                        <div class="contact-column">
+                            <h2>LUMIER.BEAULAB</h2>
+                            <p>Ruko Melawai 01 No. 31<br>Metland Cibitung<br>Bekasi, Jawa Barat</p>
+                        </div>
+                    </div>
+                    <div class="contact-footer">
+                        <div class="contact-item">
+                            <a href="https://wa.me/6289652533856" target="_blank" class="social-link"><i class="fab fa-whatsapp"></i> WhatsApp</a>
+                        </div>
+                        <div class="contact-item">
+                            <a href="https://tiktok.com/@lumier.beaulab" target="_blank" class="social-link"><i class="fab fa-tiktok"></i> @lumier.beaulab</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+   <!-- LIGHTBOX MODAL FOR ZOOM PORTFOLIO -->
+    <div id="portfolioLightbox" class="lightbox">
+        <span class="lightbox-close">&times;</span>
+        
+        <!-- Tombol Geser Kiri / Kanan (Manual Slide) -->
+        <button class="lightbox-nav lightbox-prev" aria-label="Previous">
+            <i class="fas fa-chevron-left"></i>
+        </button>
+        <button class="lightbox-nav lightbox-next" aria-label="Next">
+            <i class="fas fa-chevron-right"></i>
+        </button>
+
+        <img class="lightbox-content" id="lightboxImg" alt="Zoomed View">
+        <div id="lightboxCaption"></div>
+    </div>
+
+    <!-- JS Core Script -->
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+    <script src="welcome.js"></script>
+</body>
+</html>
